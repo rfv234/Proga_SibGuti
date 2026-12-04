@@ -60,7 +60,7 @@
 поразрядная               0          4000     0.022 мс  ░
 ```
 
-![Project Screenshot](<Снимок экрана 2026-12-03 221549.png>)
-![Project Screenshot](<Снимок экрана 2026-12-03 221616.png>)
-![Project Screenshot](<Снимок экрана 2026-12-03 221630.png>)
-![Project Screenshot](<Снимок экрана 2026-12-03 221643.png>)
+![Project Screenshot](<screens/Снимок экрана 2026-12-03 221549.png>)
+![Project Screenshot](<screens/Снимок экрана 2026-12-03 221616.png>)
+![Project Screenshot](<screens/Снимок экрана 2026-12-03 221630.png>)
+![Project Screenshot](<screens/Снимок экрана 2026-12-03 221643.png>)
